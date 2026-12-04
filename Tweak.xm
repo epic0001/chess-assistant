@@ -802,7 +802,7 @@ static void showDebugLog(void) {
 
 static void showCredits(void) {
     UIAlertController *ac = [UIAlertController
-        alertControllerWithTitle:@"Chess Assistant"
+        alertControllerWithTitle:@"GHOST XIT"
         message:@"Made by @epicccccc\n\nYouTube: @epicccccc\nDiscord: itzzace.\n\nSF18 + Auto Play by Yousseif\nGitHub: usif-x"
         preferredStyle:UIAlertControllerStyleAlert];
     [ac addAction:[UIAlertAction actionWithTitle:@"OK" style:UIAlertActionStyleDefault
@@ -1430,7 +1430,7 @@ static void clampGeloToActiveRange(void) {
         [x addTarget:self action:@selector(closeTap) forControlEvents:UIControlEventTouchUpInside];
         [x setContentHuggingPriority:1000 forAxis:UILayoutConstraintAxisHorizontal];
         UIStackView *hdr = [[UIStackView alloc] initWithArrangedSubviews:@[
-            [self lbl:@"Chess Assistant" size:22 weight:UIFontWeightBold color:UIColor.whiteColor], x]];
+            [self lbl:@"GHOST XIT" size:22 weight:UIFontWeightBold color:UIColor.whiteColor], x]];
         hdr.axis = UILayoutConstraintAxisHorizontal; hdr.alignment = UIStackViewAlignmentCenter;
         [_stack addArrangedSubview:hdr];
 
